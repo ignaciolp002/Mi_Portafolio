@@ -1,13 +1,14 @@
 "use client";
 
 import { useState } from "react";
-import { Menu, Terminal, X } from "lucide-react";
+import { ArrowRight, Menu, Terminal, X } from "lucide-react";
 import { PROFILE } from "@/data/portfolio";
 
 const NAV_LINKS = [
+  { href: "#inicio", label: "Inicio" },
   { href: "#proyectos", label: "Proyectos" },
   { href: "#stack", label: "Stack" },
-  { href: "#experiencia", label: "Experiencia" },
+  { href: "#experiencia", label: "Trayectoria" },
   { href: "#contacto", label: "Contacto" },
 ];
 
@@ -19,34 +20,44 @@ export function Navbar() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
         <a
           href="#inicio"
-          className="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-tight text-text-primary transition-colors hover:text-primary"
+          className="group inline-flex items-center gap-2.5 font-mono text-sm font-semibold tracking-tight text-text-primary transition-colors hover:text-primary"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-primary/30 bg-primary/10 text-primary">
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-primary/35 bg-primary/15 text-primary transition-transform duration-200 group-hover:scale-105 group-hover:border-primary">
             <Terminal className="h-4 w-4" aria-hidden="true" />
           </span>
           <span>{PROFILE.shortName}</span>
-          <span className="hidden text-text-secondary sm:inline">
-            / dev &amp; qa
+          <span className="hidden text-xs font-normal text-text-secondary sm:inline">
+            · Sistemas &amp; QA
           </span>
         </a>
 
-        <nav className="hidden items-center gap-6 md:flex" aria-label="Navegación principal">
+        <nav
+          className="hidden items-center gap-1 rounded-full border border-border-subtle/70 bg-surface/60 px-2 py-1 md:flex"
+          aria-label="Navegación principal"
+        >
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-text-secondary transition-colors hover:text-primary"
+              className="rounded-full px-3.5 py-1.5 text-sm font-medium text-text-secondary transition-all duration-200 hover:bg-surface-elevated hover:text-text-primary"
             >
               {link.label}
             </a>
           ))}
+        </nav>
+
+        <div className="hidden md:block">
           <a
             href="#contacto"
-            className="rounded-lg border border-primary/40 bg-primary/10 px-3.5 py-1.5 font-mono text-xs font-semibold text-primary transition-colors hover:bg-primary hover:text-canvas"
+            className="group inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-xs font-bold text-canvas transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 active:scale-95"
           >
             Hablemos
+            <ArrowRight
+              className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
+              aria-hidden="true"
+            />
           </a>
-        </nav>
+        </div>
 
         <button
           type="button"
@@ -64,13 +75,13 @@ export function Navbar() {
           className="border-t border-border-subtle bg-surface px-4 py-4 md:hidden"
           aria-label="Navegación móvil"
         >
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-2">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="rounded-lg px-2 py-1.5 text-sm font-medium text-text-secondary transition-colors hover:bg-surface-elevated hover:text-primary"
+                className="rounded-lg px-3 py-2 text-sm font-medium text-text-secondary transition-colors hover:bg-surface-elevated hover:text-primary"
               >
                 {link.label}
               </a>

@@ -65,6 +65,10 @@ export const PROJECTS: ProjectItem[] = [
       "Zavu AI",
       "Tailwind CSS",
     ],
+    imageSrc: "/images/projects/sanaia.svg",
+    imageAlt:
+      "Vista de SanaIA mostrando triaje médico conversacional con Zavu AI y mapa de hospitales con Leaflet GPS",
+    deviceLabel: "sanaia.app · Web + IA + GPS",
     repoUrl: "https://github.com/ignaciolp002",
   },
   {
@@ -82,6 +86,10 @@ export const PROJECTS: ProjectItem[] = [
       "Pruebas funcionales y validación de flujos entre la aplicación móvil (Flutter) y los endpoints del servidor.",
     ],
     stack: ["SQL", "Backend APIs", "Arquitectura BD", "Seguridad", "QA Flutter"],
+    imageSrc: "/images/projects/bolivia-health-id.svg",
+    imageAlt:
+      "Vista de Bolivia Health ID mostrando credencial móvil QR en Flutter, endpoints backend y matriz QA",
+    deviceLabel: "bolivia-health-id · Backend & QA Móvil",
     repoUrl: "https://github.com/ignaciolp002",
   },
   {
@@ -99,6 +107,10 @@ export const PROJECTS: ProjectItem[] = [
       "Panel de control de pedidos para la coordinación directa entre cliente final y operador.",
     ],
     stack: ["React", "TypeScript", "Supabase", "Tailwind CSS"],
+    imageSrc: "/images/projects/linea-verde.svg",
+    imageAlt:
+      "Vista de Línea Verde mostrando catálogo e-commerce y panel de pedidos en tiempo real con Supabase",
+    deviceLabel: "linea-verde.web · E-commerce E2E",
     repoUrl: "https://github.com/ignaciolp002",
   },
 ];

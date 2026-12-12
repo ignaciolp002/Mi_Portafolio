@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" rx="16" fill="#090F1A"/>
+
+  <!-- Storefront Header -->
+  <rect x="24" y="20" width="912" height="48" rx="10" fill="#111827" stroke="#1E293B"/>
+  <rect x="42" y="34" width="20" height="20" rx="6" fill="#10B981"/>
+  <text x="72" y="49" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Linea Verde</text>
+  <text x="164" y="49" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">E-commerce Full-Stack · React + Supabase</text>
+  <rect x="758" y="30" width="160" height="28" rx="14" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="838" y="48" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="11" font-weight="600">Carrito (2) · Bs 245</text>
+
+  <!-- Left Catalog Grid -->
+  <rect x="24" y="84" width="570" height="436" rx="12" fill="#111827" stroke="#1E293B"/>
+  <text x="46" y="114" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">CATALOGO INTERACTIVO EN TIEMPO REAL</text>
+
+  <!-- Product Card 1 -->
+  <rect x="46" y="132" width="252" height="174" rx="12" fill="#0B1322" stroke="#1E293B"/>
+  <rect x="62" y="146" width="220" height="76" rx="8" fill="#10B981" fill-opacity="0.12"/>
+  <circle cx="172" cy="184" r="22" fill="#10B981" fill-opacity="0.3"/>
+  <text x="62" y="246" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Kit Eco Hogar</text>
+  <text x="62" y="266" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Stock: 18 unidades</text>
+  <text x="62" y="290" fill="#34D399" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Bs 140</text>
+  <rect x="194" y="272" width="88" height="24" rx="6" fill="#38BDF8"/>
+  <text x="238" y="288" text-anchor="middle" fill="#090D16" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">+ Agregar</text>
+
+  <!-- Product Card 2 -->
+  <rect x="318" y="132" width="252" height="174" rx="12" fill="#0B1322" stroke="#1E293B"/>
+  <rect x="334" y="146" width="220" height="76" rx="8" fill="#38BDF8" fill-opacity="0.12"/>
+  <circle cx="444" cy="184" r="22" fill="#38BDF8" fill-opacity="0.3"/>
+  <text x="334" y="246" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Botella Termica Pro</text>
+  <text x="334" y="266" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Stock: 24 unidades</text>
+  <text x="334" y="290" fill="#34D399" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Bs 105</text>
+  <rect x="466" y="272" width="88" height="24" rx="6" fill="#38BDF8"/>
+  <text x="510" y="288" text-anchor="middle" fill="#090D16" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">+ Agregar</text>
+
+  <!-- Product Card 3 -->
+  <rect x="46" y="324" width="252" height="174" rx="12" fill="#0B1322" stroke="#1E293B"/>
+  <rect x="62" y="338" width="220" height="76" rx="8" fill="#10B981" fill-opacity="0.12"/>
+  <circle cx="172" cy="376" r="22" fill="#10B981" fill-opacity="0.3"/>
+  <text x="62" y="438" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Bolsa Reutilizable</text>
+  <text x="62" y="458" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Stock: 45 unidades</text>
+  <text x="62" y="482" fill="#34D399" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Bs 45</text>
+  <rect x="194" y="464" width="88" height="24" rx="6" fill="#1E293B"/>
+  <text x="238" y="480" text-anchor="middle" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="600">+ Agregar</text>
+
+  <!-- Product Card 4 -->
+  <rect x="318" y="324" width="252" height="174" rx="12" fill="#0B1322" stroke="#1E293B"/>
+  <rect x="334" y="338" width="220" height="76" rx="8" fill="#F59E0B" fill-opacity="0.1"/>
+  <circle cx="444" cy="376" r="22" fill="#F59E0B" fill-opacity="0.28"/>
+  <text x="334" y="438" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Pack Organico</text>
+  <text x="334" y="458" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Stock: 12 unidades</text>
+  <text x="334" y="482" fill="#34D399" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Bs 185</text>
+  <rect x="466" y="464" width="88" height="24" rx="6" fill="#1E293B"/>
+  <text x="510" y="480" text-anchor="middle" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="600">+ Agregar</text>
+
+  <!-- Right Panel: Operator & Order Control -->
+  <rect x="612" y="84" width="324" height="436" rx="12" fill="#111827" stroke="#1E293B"/>
+  <text x="634" y="114" fill="#10B981" font-family="ui-monospace, monospace" font-size="11" font-weight="700">PANEL OPERADOR · PEDIDOS E2E</text>
+
+  <rect x="634" y="132" width="280" height="104" rx="10" fill="#090D16" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="652" y="156" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">Pedido #LV-1042</text>
+  <rect x="814" y="140" width="84" height="22" rx="11" fill="#10B981" fill-opacity="0.18"/>
+  <text x="856" y="155" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="10">Confirmado</text>
+  <text x="652" y="182" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">1x Kit Eco Hogar · 1x Botella Pro</text>
+  <text x="652" y="216" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">Total: Bs 245 · Pagado</text>
+
+  <!-- State Pipeline -->
+  <text x="634" y="268" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600">Trazabilidad Cliente - Operador</text>
+
+  <rect x="634" y="284" width="280" height="42" rx="8" fill="#0B1322" stroke="#1E293B"/>
+  <circle cx="654" cy="305" r="5" fill="#10B981"/>
+  <text x="670" y="309" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">1. Orden registrada en Supabase</text>
+
+  <rect x="634" y="336" width="280" height="42" rx="8" fill="#0B1322" stroke="#1E293B"/>
+  <circle cx="654" cy="357" r="5" fill="#10B981"/>
+  <text x="670" y="361" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">2. Stock actualizado automaticamente</text>
+
+  <rect x="634" y="388" width="280" height="42" rx="8" fill="#0B1322" stroke="#38BDF8" stroke-opacity="0.45"/>
+  <circle cx="654" cy="409" r="5" fill="#38BDF8"/>
+  <text x="670" y="413" fill="#38BDF8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="600">3. Operador notificado en vivo</text>
+
+  <rect x="634" y="448" width="280" height="44" rx="10" fill="#10B981"/>
+  <text x="774" y="475" text-anchor="middle" fill="#090D16" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">Despachar Pedido #LV-1042</text>
+</svg>

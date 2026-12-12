@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
+import { CustomCursor } from "@/components/ui/CustomCursor";
 import "./globals.css";
 
 const inter = Inter({
@@ -49,6 +50,7 @@ export default function RootLayout({
         suppressHydrationWarning
         className="min-h-screen bg-canvas text-text-primary antialiased"
       >
+        <CustomCursor />
         {children}
       </body>
     </html>

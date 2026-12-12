@@ -10,6 +10,9 @@ export interface ProjectItem {
   summary: string;
   highlights: string[];
   stack: string[];
+  imageSrc: string;
+  imageAlt: string;
+  deviceLabel: string;
   repoUrl?: string;
 }
 
