@@ -9,7 +9,7 @@ export function ProjectsSection() {
         <SectionHeading
           eyebrow="Proyectos Destacados"
           title="Soluciones reales desde la arquitectura hasta la calidad"
-          description="Proyectos web y móviles enfocados en impacto social, seguridad de datos y flujos completos en producción."
+          description="Proyectos web Full-Stack y backend de sistemas enfocados en impacto social, seguridad de datos y flujos verificados en producción."
         />
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">

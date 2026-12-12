@@ -17,7 +17,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Boris Lucuy | Software Developer & QA Engineer",
   description:
-    "Portafolio profesional de Boris Ignacio Lucuy Peralta. Desarrollo Full-Stack (Next.js, React, Flutter, Supabase) y QA / DevSecOps (Pruebas funcionales, Docker, WildFly).",
+    "Portafolio profesional de Boris Ignacio Lucuy Peralta. Desarrollo Web Full-Stack (Next.js, React, TypeScript, Supabase) y QA / DevSecOps (Pruebas funcionales web y móviles, Docker, WildFly).",
   keywords: [
     "Boris Lucuy",
     "Software Developer",

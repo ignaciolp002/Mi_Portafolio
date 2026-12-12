@@ -24,8 +24,8 @@ export function TechStackSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="Stack Técnico"
-          title="Ingeniería Full-Stack combinada con QA & DevSecOps"
-          description="Tecnologías organizadas por capa para construir interfaces ágiles, backends confiables y despliegues verificados."
+          title="Desarrollo Web Full-Stack combinado con QA & DevSecOps"
+          description="Tecnologías organizadas por capa: desarrollo web (frontend, backend y bases de datos) junto a testing funcional web/móvil y despliegue."
         />
 
         <div className="grid gap-6 lg:grid-cols-3">

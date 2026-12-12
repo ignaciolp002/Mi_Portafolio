@@ -11,12 +11,12 @@ export const PROFILE: ProfileData = {
   shortName: "Boris Lucuy",
   headline: "Software Developer & QA Engineer",
   subheadline:
-    "Desarrollo aplicaciones Full-Stack (Next.js, React, Flutter, Supabase) y aseguro su calidad, estabilidad y despliegue mediante pruebas funcionales, Docker y WildFly.",
-  bio: "Estudiante del 9no semestre de Ingeniería en Sistemas en UTEPSA con enfoque híbrido entre el desarrollo Full-Stack y el Aseguramiento de la Calidad (QA / DevSecOps). Combino la construcción de productos web y móviles escalables con prácticas de verificación funcional, contenerización y despliegue seguro.",
+    "Desarrollo aplicaciones web Full-Stack (Next.js, React, TypeScript, Supabase) y aseguro la calidad en productos web y móviles mediante pruebas funcionales, Docker y WildFly.",
+  bio: "Estudiante del 9no semestre de Ingeniería en Sistemas en UTEPSA con enfoque híbrido entre el desarrollo Web Full-Stack y el Aseguramiento de la Calidad (QA / DevSecOps). Combino la construcción de aplicaciones web modernas (frontend, backend y bases de datos) con pruebas funcionales web y móviles, contenerización y despliegue seguro.",
   location: "Santa Cruz de la Sierra, Bolivia",
   email: "ignaciolp002@gmail.com",
   phone: "+591 65907983",
-  availability: "Disponible para proyectos y oportunidades Full-Stack / QA",
+  availability: "Disponible para roles de Web Full-Stack & QA Engineer",
   links: {
     github: "https://github.com/ignaciolp002",
     // Verifica y ajusta tu slug exacto de LinkedIn si es diferente
@@ -38,7 +38,7 @@ export const PROFILE: ProfileData = {
 export const HERO_METRICS = [
   { label: "Hackathon", value: "1.er Lugar", detail: "Cursor Buildathon Bolivia" },
   { label: "Experiencia", value: "QA & DevSecOps", detail: "Tesabiz · Docker & WildFly" },
-  { label: "Perfil", value: "Full-Stack + QA", detail: "Next.js · Flutter · Supabase" },
+  { label: "Perfil", value: "Web Full-Stack + QA", detail: "Next.js · Supabase · Testing" },
 ];
 
 export const PROJECTS: ProjectItem[] = [
@@ -70,18 +70,18 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: "bolivia-health-id",
     title: "Bolivia Health ID",
-    subtitle: "Aplicación Móvil del Ecosistema de Salud",
-    role: "Flutter & Backend Developer",
-    metricBadge: "Mobile + Backend · Seguridad de Datos",
+    subtitle: "Ecosistema de Salud (Backend & QA Móvil)",
+    role: "Backend Developer",
+    metricBadge: "Backend + Seguridad · App Flutter",
     metricTone: "qa",
     summary:
-      "Ecosistema digital de salud diseñado para conectar pacientes y servicios médicos con una arquitectura de datos robusta y comunicación protegida entre cliente móvil y servidor.",
+      "Participación en el ecosistema digital de salud enfocado en la arquitectura del servidor, base de datos y validación funcional de la aplicación móvil desarrollada en Flutter.",
     highlights: [
-      "Desarrollo de interfaces móviles multiplataforma con Flutter orientadas a usabilidad médica.",
       "Diseño y despliegue de la arquitectura de base de datos relacional y lógica del servidor.",
-      "Integración de servicios backend priorizando la integridad y seguridad de datos sensibles.",
+      "Integración de servicios backend garantizando la correcta comunicación y seguridad de los datos de usuarios.",
+      "Pruebas funcionales y validación de flujos entre la aplicación móvil (Flutter) y los endpoints del servidor.",
     ],
-    stack: ["Flutter", "SQL", "Backend APIs", "Arquitectura BD", "Seguridad"],
+    stack: ["SQL", "Backend APIs", "Arquitectura BD", "Seguridad", "QA Flutter"],
     repoUrl: "https://github.com/ignaciolp002",
   },
   {
@@ -106,14 +106,13 @@ export const PROJECTS: ProjectItem[] = [
 export const TECH_CATEGORIES: TechCategory[] = [
   {
     id: "frontend",
-    title: "Frontend / Mobile",
-    subtitle: "Interfaces web modernas y aplicaciones móviles multiplataforma",
+    title: "Frontend Web",
+    subtitle: "Interfaces web modernas, responsivas y orientadas a producto",
     accent: "primary",
     items: [
       { name: "Next.js", level: "App Router · SSR/SSG" },
       { name: "React", level: "Componentes & Estado" },
       { name: "TypeScript", level: "Tipado estricto" },
-      { name: "Flutter", level: "Apps móviles multiplataforma" },
       { name: "Tailwind CSS", level: "UI Design Systems" },
       { name: "Leaflet", level: "Mapas & Geolocalización" },
     ],
@@ -121,7 +120,7 @@ export const TECH_CATEGORIES: TechCategory[] = [
   {
     id: "backend",
     title: "Backend / DB",
-    subtitle: "Persistencia, APIs e integración de inteligencia artificial",
+    subtitle: "Persistencia, lógica de servidor e integración de APIs e IA",
     accent: "secondary",
     items: [
       { name: "Supabase", level: "Postgres, Auth & Realtime" },
@@ -134,10 +133,10 @@ export const TECH_CATEGORIES: TechCategory[] = [
   {
     id: "qa",
     title: "QA & Seguridad",
-    subtitle: "Calidad de software, contenedores y entornos empresariales",
+    subtitle: "Testing funcional web/móvil, contenedores y entornos empresariales",
     accent: "qa",
     items: [
-      { name: "Pruebas Funcionales", level: "Validación E2E & regresión" },
+      { name: "QA Web & Móvil", level: "Pruebas funcionales (incl. Flutter)" },
       { name: "Docker", level: "Contenerización de entornos" },
       { name: "WildFly", level: "Servidores de aplicaciones Java" },
       { name: "Seguridad de Datos", level: "Validación e integridad" },
@@ -155,12 +154,12 @@ export const EXPERIENCES: ExperienceItem[] = [
     location: "Santa Cruz de la Sierra, Bolivia",
     badge: "QA · Docker · WildFly",
     highlights: [
-      "Diseño y ejecución de pruebas funcionales para validar flujos críticos de negocio antes de su paso a producción.",
+      "Diseño y ejecución de pruebas funcionales en aplicaciones web y móviles para validar flujos críticos antes de producción.",
       "Administración y verificación de entornos contenerizados con Docker para garantizar consistencia entre pruebas y despliegue.",
       "Despliegue, monitoreo y validación de aplicaciones empresariales sobre servidores de aplicaciones WildFly.",
       "Documentación de incidencias, pruebas de regresión y coordinación continua con el equipo de desarrollo bajo enfoque DevSecOps.",
     ],
-    tags: ["Pruebas Funcionales", "Docker", "WildFly", "QA", "DevSecOps"],
+    tags: ["Pruebas Funcionales", "QA Móvil & Web", "Docker", "WildFly", "DevSecOps"],
   },
 ];
 
